@@ -1,7 +1,7 @@
 ---
 title: "mb-submit-memory"
 doc-id: "mb-4aabe3b9"
-updated: "2026-11-17"
+updated: "2026-12-14"
 ---
 
 # mb-submit-memory
@@ -250,14 +250,16 @@ went wrong.
 
 Append to this skill's own log location — `/mnt/c/mybizz/logs/mb-submit-memory/`: the file path submitted, the confidence
 score and method used, whether a contradiction was detected, the real
-outcome (`promoted` or `under_review`), and the real `memory_id`.
+outcome (`promoted` or `under_review`), and the real `memory_id`. In a
+project workspace, where that folder is refused, give the entry to the
+developer as one literal line, `printf '%s\n' '<entry>' >> <log file>`.
 
 ### Step 9 — Learnings
 
 Record anything durable that would help next time — a search-term pattern
 that worked well, a source where content tends to need a lower confidence
 band, a naming convention confirmed for a specific project. Write to the
-same learnings location checked in Step 1.
+same learnings location checked in Step 1, in the same way as Step 8.
 
 ### End of run
 

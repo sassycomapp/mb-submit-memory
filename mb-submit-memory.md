@@ -2,6 +2,8 @@
 title: "mb-submit-memory"
 doc-id: "mb-4aabe3b9"
 updated: "2026-12-14"
+type: system
+aliases: ["mb-4aabe3b9"]
 ---
 
 # mb-submit-memory
